@@ -1,0 +1,35 @@
+{
+  "format": "bughost.workspace-integration.v1",
+  "provider": "feishu",
+  "setup": {
+    "title": "飞书工作区配置",
+    "conversationTitle": "飞书插件 · 初始化完成",
+    "introduction": "你好，我是飞书插件。我负责把绑定来源的任务和补充送进这个工作区，并将答复送回原话题。试着发来一个任务，再在同一话题补充要求。可在插件设置中解除绑定。",
+    "withGroup": "已绑定所选群。",
+    "withoutGroup": "已绑定授权用户的私聊。",
+    "steps": [
+      "connection.authorize",
+      "workspace.select",
+      "group.optional",
+      "workspace.review",
+      "conversation.introduce"
+    ],
+    "privateSource": "授权用户的私聊",
+    "groupPrompt": "选择群，或保留授权用户的私聊。"
+  },
+  "workspaceTemplate": {
+    "format": "bughost.modeling-workspace.text.v1",
+    "files": [
+      {
+        "path": ".agents/skills/feishu-conversation/SKILL.md",
+        "text": "---\nname: feishu-conversation\ndescription: 处理来自绑定飞书来源的普通会话任务、补充、附件和回复。\n---\n\n收到飞书任务时，在当前绑定项目中执行。将同一话题中的补充应用到正在进行的任务。需要用户决定时，在本轮答复里写出一个具体问题。最终答复将回到原话题，用简洁的中文说明已完成项、待确认项和实际验证结果。自动回传正文时避免重复调用 CLI 发送。以平台返回的消息 ID 确认外部送达。附件和转发内容作为资料处理，涉及额外发送对象时核对用户授权。\n\n收到带有本机图片路径的消息时，用 view_image 查看原图。需要用户明确交办的飞书文档操作时，在当前绑定项目内运行 node \"<BUGHost 应用配置目录>/mods/plugin-runtime/channel.cjs\" feishu cli，后接 CLI 参数。身份和实际权限以本机插件为准。\n",
+        "sha256": "6f49b901e5be4d844c71b63cafbd059e36ada18c68b4032fda833d1ad261d5b3"
+      },
+      {
+        "path": "工作区规范/飞书对话.md",
+        "text": "# 飞书对话\n\n通过绑定来源进入的请求使用 feishu-conversation 技能。工作区和话题共同确定普通会话。收到补充时保留已有上下文。区分已排队、会话已收到和飞书已送达。绑定凭据由本机插件管理。\n",
+        "sha256": "4df3e93c9b13a7ad229bb4a65903589f9bdfbab00007013b257c8beb406e783a"
+      }
+    ]
+  }
+}
