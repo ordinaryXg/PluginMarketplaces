@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "modeling-probe",
+  "name": "3D 建模 B · 主视觉派生",
+  "description": "先定主视觉，再派生同一设计的辅助视图，用真实部件验证主要不确定性。",
+  "introduction": "3D 建模 B · 主视觉派生。先定主视觉，再派生同一设计的辅助视图，用真实部件验证主要不确定性。 请在当前绑定的工作区先初始化并校验随包的工作区文件，再介绍本组策略和可用技能。",
+  "version": "0.9.1",
+  "tags": [
+    "3d"
+  ],
+  "scope": "workspace",
+  "surfaces": [
+    "conversation"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "entry": "experiment.bug",
+  "sha256": "e1ba73229d069b03ab72d205ad6cf8ce07ebc7b0713cc5055731fd2942f852e4",
+  "capabilities": [
+    "workspace.modeling.feedback"
+  ]
+}

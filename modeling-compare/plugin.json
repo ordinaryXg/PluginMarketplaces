@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "modeling-compare",
+  "name": "3D 建模 C · 结构草图先行",
+  "description": "先建立共享尺度的结构草图，再由草图引导主视觉，并依独立交付效果修正。",
+  "introduction": "3D 建模 C · 结构草图先行。先建立共享尺度的结构草图，再由草图引导主视觉，并依独立交付效果修正。 请在当前绑定的工作区先初始化并校验随包的工作区文件，再介绍本组策略和可用技能。",
+  "version": "0.9.1",
+  "tags": [
+    "3d"
+  ],
+  "scope": "workspace",
+  "surfaces": [
+    "conversation"
+  ],
+  "platforms": [
+    "windows"
+  ],
+  "entry": "experiment.bug",
+  "sha256": "6813556581d0fdfba6f8475efc790c4fed983e7635dce2bcc9564fa8b778dcdf",
+  "capabilities": [
+    "workspace.modeling.feedback"
+  ]
+}
