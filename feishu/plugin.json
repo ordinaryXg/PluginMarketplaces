@@ -3,7 +3,7 @@
   "id": "feishu",
   "name": "飞书",
   "description": "在绑定工作区的普通会话处理飞书任务和同一话题的补充。",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "tags": [
     "collaboration",
     "session-tools"
@@ -16,7 +16,7 @@
     "conversation"
   ],
   "entry": "feishu.bug",
-  "sha256": "277770f1fc87eddd6939fb0cc6daf5522b2abd43995f5b2d296d157bd7c51955",
+  "sha256": "eac94b409f1e99747c230b950618dd29d880e35ff4d6a8c82e09330c735e138e",
   "capabilities": [
     "connection.authorize",
     "workspace.bind",
