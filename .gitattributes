@@ -1,0 +1,2 @@
+# Preserve release package bytes for manifest SHA-256 checks.
+* -text

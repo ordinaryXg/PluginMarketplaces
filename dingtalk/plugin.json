@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "dingtalk",
+  "name": "钉钉",
+  "description": "连接组织账号，在指定工作区的普通会话查询待办、引用人员和发送群内提醒。",
+  "version": "1.1.1",
+  "scope": "workspace",
+  "surfaces": [
+    "conversation"
+  ],
+  "entry": "dingtalk.bug",
+  "sha256": "fc446714e1b27eda82e48ccefe2bd69808e79b5a175b6596ba19f8b79be5f153",
+  "platforms": [
+    "windows"
+  ],
+  "capabilities": [
+    "connection.authorize",
+    "workspace.bind",
+    "conversation.todos",
+    "conversation.people",
+    "conversation.sendMention",
+    "agenda.subscribe",
+    "agenda.history",
+    "agenda.reply",
+    "agenda.attachment"
+  ],
+  "dependency": {
+    "file": "runtime.exe",
+    "sha256": "f17a137893e2544b8a80eba54d2193b4956fadfb1741d909e98d529c78145b6a"
+  },
+  "tags": [
+    "collaboration",
+    "session-tools"
+  ]
+}

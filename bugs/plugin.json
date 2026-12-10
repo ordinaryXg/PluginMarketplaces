@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "bugs",
+  "name": "兔八哥",
+  "description": "用桌宠动作查看普通会话状态，点击角色返回待处理会话。",
+  "version": "1.2.1",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "entry": "rabbit.bug",
+  "sha256": "c39c39d716a394db6babf520c77f1d42f3b72ece3569541765244419ac9f28fb",
+  "capabilities": [
+    "session.attention"
+  ],
+  "scope": "host",
+  "surfaces": [
+    "desktop",
+    "preview"
+  ],
+  "autoStart": true,
+  "introduction": "我是兔八哥。我用动作提醒你普通会话的进展。看到待处理或未读完成的动作时，点我就能回到对应会话。你可以在预览区和桌面悬浮之间切换。启用后，我会随 BUGHost 启动。",
+  "tags": [
+    "desktop",
+    "session-tools"
+  ]
+}

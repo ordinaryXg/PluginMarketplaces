@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ladybug",
+  "name": "溜号",
+  "description": "在桌面爬行的六足瓢虫，靠近时缩腿，点击可穿透。",
+  "version": "1.2.1",
+  "platforms": [
+    "windows"
+  ],
+  "entry": "ladybug.bug",
+  "sha256": "2a4789828584237d44afee1d33023519ca55398b829bb3a55cb1e3abb5ce2bd4",
+  "capabilities": [
+    "desktop.wander"
+  ],
+  "scope": "host",
+  "surfaces": [
+    "desktop"
+  ],
+  "autoStart": true,
+  "introduction": "我是溜号。我会在 Windows 桌面上爬行。把鼠标移近，我就会缩腿；点击会落到下面的窗口。想让我休息，可以在插件设置点「停止」；点「停用」还会关闭下次自启动。",
+  "tags": [
+    "desktop"
+  ]
+}
